@@ -90,7 +90,7 @@ Learning** and **Streamlit** works?
     ```
 
 - Download `model_Xception_ft.hdf5` model from
-   [here](https://drive.google.com/file/d/1vPS_j2AW3M1W8GydREEDw6CDENSgVwCy/view?usp=share_link)
+   [here](https://drive.google.com/file/d/1f8SPW6T8KUl79fn0RVaA9VTJTsisACFO/view?usp=sharing)
    to run the application. Create `models` folder and copy the model here.
 
     ```shell
