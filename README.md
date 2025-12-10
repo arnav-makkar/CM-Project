@@ -51,7 +51,7 @@ osteoarthritis based on X-ray images.
 │   ├── test
 │   ├── train
 │   └── val
-├── environment.yml
+├── requirements.txt
 └── src
     ├── 01_data_preparation.ipynb
     ├── 02_ensemble_models.ipynb
@@ -62,6 +62,69 @@ osteoarthritis based on X-ray images.
     └── models
         └── model_Xception_ft.hdf5
 ```
+
+## Project Setup
+
+### Clone this repository
+
+```shell
+git clone https://github.com/arnav-makkar/CM-Project.git
+cd CM-Project
+```
+
+### Configure environment
+
+- Create a virtual environment
+
+    ```shell
+    python3 -m venv venv
+    ```
+
+- Activate the virtual environment
+
+    ```shell
+    # On macOS/Linux:
+    source venv/bin/activate
+    
+    # On Windows:
+    venv\Scripts\activate
+    ```
+
+- Install dependencies
+
+    ```shell
+    pip install -r requirements.txt
+    ```
+
+- Download `model_Xception_ft.hdf5` model from
+   [here](https://drive.google.com/file/d/1f8SPW6T8KUl79fn0RVaA9VTJTsisACFO/view?usp=sharing)
+   to run the application. Create `models` folder and copy the model here.
+
+    ```shell
+    mkdir -p src/models
+    # Copy the downloaded model_Xception_ft.hdf5 to src/models/
+    ```
+
+- Download the dataset from [Knee Osteoarthritis Dataset with Severity
+   Grading](https://www.kaggle.com/datasets/shashwatwork/knee-osteoarthritis-dataset-with-severity)
+   to train the model and test the application. Create `dataset` folder and copy
+   the data here.
+
+    ```shell
+    mkdir dataset
+    # Copy the dataset folders (train, val, test) to dataset/
+    ```
+
+- Run it:
+
+    ```shell
+    streamlit run app/app.py
+    ```
+
+    As soon as you run the script, a local Streamlit server will spin up, and
+    your app will open in a new tab in your default web browser.
+
+    Or you can navigate to `http://localhost:8501`.
 
 ## Methodology
 
